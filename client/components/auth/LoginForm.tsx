@@ -25,8 +25,8 @@ export default function LoginForm({}: Props) {
     handleSubmit,
   } = useForm<FormData>({
     defaultValues: {
-      email: "gurungebraj22@gmail.com",
-      password: "Test@1234",
+      email: "admin@gmail.com",
+      password: "admin123",
     },
     resolver: zodResolver(LoginSchema),
   });
@@ -51,7 +51,7 @@ export default function LoginForm({}: Props) {
       toast.success("Logged in successfully!", {
         id: "login",
       });
-      router.push("/dashboard");
+      router.push("/");
     } catch (error: any) {
       if (error && error.response) {
         toast.error(error.response.data.msg, {

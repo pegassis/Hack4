@@ -11,7 +11,6 @@ import {
 } from "@/components/ui/dropdown-menu";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import Link from "next/link";
-import { deleteCookie } from "cookies-next";
 
 type Props = {};
 
@@ -20,27 +19,16 @@ export default function UserNav({}: Props) {
     <DropdownMenu>
       <DropdownMenuTrigger className="outline-none select-none">
         <Avatar className="select-none">
-          <AvatarImage src="https://github.com/ebraj.png" alt="@ebraj" />
-          <AvatarFallback>EG</AvatarFallback>
+          <AvatarImage src="https://4kwallpapers.com/images/wallpapers/howling-wolf-black-2048x2048-15544.png" alt="WOLF" />
+          <AvatarFallback>WOLF</AvatarFallback>
         </Avatar>
       </DropdownMenuTrigger>
       <DropdownMenuContent align="end">
-        <DropdownMenuLabel>Admin</DropdownMenuLabel>
+        <DropdownMenuLabel>Menu</DropdownMenuLabel>
         <DropdownMenuSeparator />
         <DropdownMenuItem>
           <Link href={"/"}>Homepage</Link>
-        </DropdownMenuItem>
-        <DropdownMenuItem>
-          <Link href={"/dashboard"}>Dashboard</Link>
-        </DropdownMenuItem>
-        <DropdownMenuSeparator />
-        <DropdownMenuItem
-          onClick={() => {
-            deleteCookie("token");
-            window.location.pathname = "/auth/login";
-          }}
-        >
-          Logout
+          
         </DropdownMenuItem>
       </DropdownMenuContent>
     </DropdownMenu>

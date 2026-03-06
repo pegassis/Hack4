@@ -8,6 +8,7 @@ cvzone==1.6.1
 cycler==0.12.1
 dnspython==2.5.0
 filelock==3.13.1
+filterpy==1.4.5
 Flask==3.0.0
 Flask-Cors==4.0.0
 Flask-JWT-Extended==4.6.0
